@@ -4,14 +4,14 @@
 
 **Self-Hosted Native Android Notification Bridge, Media Forwarder & Telegram Remote Control Hub**
 
-[![Version](https://img.shields.io/badge/version-v1.4.2-7c3aed?style=for-the-badge)](https://github.com/francisrozarioshovon-cell/Allioyth/releases/latest)
+[![Version](https://img.shields.io/badge/version-v1.4.2-7c3aed?style=for-the-badge)](https://github.com/shovonrdx/Allioyth/releases/latest)
 [![Android](https://img.shields.io/badge/Android-9.0%20--%2016%20(API%2028%2B)-3ddc84?style=for-the-badge&logo=android&logoColor=white)](app/build.gradle.kts)
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.9%20%7C%20JVM%2017-7f52ff?style=for-the-badge&logo=kotlin&logoColor=white)](app/build.gradle.kts)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 [![Zero Root](https://img.shields.io/badge/Root%20%2F%20Shizuku-Not%20Required-10b981?style=for-the-badge)](#why-zero-root--banking-app-safe)
 [![Educational Use](https://img.shields.io/badge/Purpose-Educational%20%26%20Personal%20Only-f59e0b?style=for-the-badge)](#%EF%B8%8F-disclaimer--educational-purpose-only)
 
-[Download Latest APK](https://github.com/francisrozarioshovon-cell/Allioyth/releases/latest) · [UI Showcase](#-ui-showcase) · [Architecture](#%EF%B8%8F-system-architecture) · [Setup Guide](#-step-by-step-setup-guide) · [Bot Commands](#-telegram-bot-command-reference) · [Build From Source](#%EF%B8%8F-building-from-source)
+[Download Latest APK](https://github.com/shovonrdx/Allioyth/releases/latest) · [UI Showcase](#-ui-showcase) · [Architecture](#%EF%B8%8F-system-architecture) · [Setup Guide](#-step-by-step-setup-guide) · [Bot Commands](#-telegram-bot-command-reference) · [Build From Source](#%EF%B8%8F-building-from-source)
 
 </div>
 
@@ -152,7 +152,7 @@ Send any command directly to your own private bot chat (or tap `/menu` for butto
 
 ### Step 2: Install Allioyth APK
 
-1. Download **`Allioyth-v1.4.2.apk`** from the [Releases](https://github.com/francisrozarioshovon-cell/Allioyth/releases/latest) page onto your secondary Android phone (Android 9.0–16).
+1. Download **`Allioyth-v1.4.2.apk`** from the [Releases](https://github.com/shovonrdx/Allioyth/releases/latest) page onto your secondary Android phone (Android 9.0–16).
 2. Enable **"Install unknown apps"** for your browser or file manager if prompted, then install.
 3. Open **Allioyth** and create your **4–8 digit Vault PIN** (you can optionally enable Fingerprint/Biometric unlock in Settings).
 
@@ -206,7 +206,7 @@ Inside **Settings**, you can optionally add:
 ### Clone, Test & Build
 
 ```bash
-git clone https://github.com/francisrozarioshovon-cell/Allioyth.git
+git clone https://github.com/shovonrdx/Allioyth.git
 cd Allioyth
 
 # Point Gradle to your local Android SDK (local.properties is git-ignored)
@@ -308,7 +308,7 @@ Allioyth/
 <details>
 <summary><strong>In-place OTA update says "App not installed"</strong></summary>
 
-Android requires APK updates to be signed with the **same signing certificate** as the installed app. Always install official releases from this repository's [GitHub Releases](https://github.com/francisrozarioshovon-cell/Allioyth/releases), or if switching from a self-compiled debug build, export an encrypted `.allioyth` config backup first, uninstall the old build, install the release APK, and restore your backup.
+Android requires APK updates to be signed with the **same signing certificate** as the installed app. Always install official releases from this repository's [GitHub Releases](https://github.com/shovonrdx/Allioyth/releases), or if switching from a self-compiled debug build, export an encrypted `.allioyth` config backup first, uninstall the old build, install the release APK, and restore your backup.
 </details>
 
 ---
