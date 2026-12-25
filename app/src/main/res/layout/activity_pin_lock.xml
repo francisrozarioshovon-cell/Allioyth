@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_lu_canvas"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="28dp"
+        android:paddingVertical="36dp">
+
+        <!-- Frosted Violet Medallion -->
+        <FrameLayout
+            android:layout_width="68dp"
+            android:layout_height="68dp"
+            android:background="@drawable/bg_pill_badge">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_gravity="center"
+                android:contentDescription="Lock"
+                android:src="@drawable/ic_lock" />
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:letterSpacing="0.18"
+            android:text="ALLIOYTH"
+            android:textColor="@color/accent_soft"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvPinTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Vault Locked"
+            android:textColor="@color/text_primary"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvPinSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="Enter your 4–6 digit PIN and tap ✓"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+
+        <!-- 6 Glowing PIN Dots -->
+        <LinearLayout
+            android:id="@+id/pinDotsRow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/pinDot0"
+                android:layout_width="13dp"
+                android:layout_height="13dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_circle_dot" />
+
+            <View
+                android:id="@+id/pinDot1"
+                android:layout_width="13dp"
+                android:layout_height="13dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_circle_dot" />
+
+            <View
+                android:id="@+id/pinDot2"
+                android:layout_width="13dp"
+                android:layout_height="13dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_circle_dot" />
+
+            <View
+                android:id="@+id/pinDot3"
+                android:layout_width="13dp"
+                android:layout_height="13dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_circle_dot" />
+
+            <View
+                android:id="@+id/pinDot4"
+                android:layout_width="13dp"
+                android:layout_height="13dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_circle_dot" />
+
+            <View
+                android:id="@+id/pinDot5"
+                android:layout_width="13dp"
+                android:layout_height="13dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_circle_dot" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvPinError"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:minHeight="20dp"
+            android:text=""
+            android:textColor="@color/status_err"
+            android:textSize="13sp" />
+
+        <!-- 3x4 Obsidian Hairline Keypad -->
+        <GridLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:columnCount="3"
+            android:rowCount="4"
+            android:useDefaultMargins="false">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKey1"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="1" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKey2"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="2" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKey3"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="3" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKey4"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="4" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKey5"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="5" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKey6"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="6" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKey7"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="7" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKey8"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="8" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKey9"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="9" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKeyBack"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="⌫"
+                android:textColor="@color/text_secondary"
+                android:textSize="20sp"
+                app:backgroundTint="@color/surface_card" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKey0"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="0" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnKeySubmit"
+                style="@style/PinKeyButton"
+                android:layout_margin="8dp"
+                android:text="✓"
+                android:textColor="@color/text_primary"
+                android:textSize="22sp"
+                app:backgroundTint="@color/accent_blue"
+                app:strokeColor="@color/accent_soft" />
+        </GridLayout>
+
+        <!-- Biometric / Fingerprint Pill -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBiometricUnlock"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginTop="20dp"
+            android:paddingHorizontal="20dp"
+            android:text="Unlock with Biometrics"
+            android:textColor="@color/accent_soft"
+            android:textSize="13sp"
+            android:visibility="gone"
+            app:cornerRadius="999dp"
+            app:icon="@drawable/ic_fingerprint"
+            app:iconTint="@color/accent_soft"
+            app:strokeColor="@color/stroke_violet" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPinCancel"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Cancel"
+            android:textColor="@color/text_secondary"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>

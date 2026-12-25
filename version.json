@@ -1,0 +1,7 @@
+{
+  "versionCode": 8,
+  "versionName": "1.4.2",
+  "apkUrl": "https://github.com/francisrozarioshovon-cell/Allioyth/releases/download/v1.4.2/Allioyth-v1.4.2.apk",
+  "sha256": "ba12b38dbe8d6405d0fe5e142f1cbbaf0157f11bd3a5088fbae15fb7b1a79baa",
+  "changelog": "• Initial public open-source release (v1.4.2)\n• Playable WhatsApp voice notes, photos & PDF forwarding across Android 9–16\n• Native OTA updater with SHA-256 verification (in-app & /update from Telegram)\n• 2-way text & voice swipe-reply, OTP spotlight, Dual-SIM badges, Smart Away & Auto-Translate\n• Banking-app safe architecture: zero root, zero Shizuku, zero Accessibility Service"
+}

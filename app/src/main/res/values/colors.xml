@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locally Uncensored (locallyuncensored.com) Obsidian + Electric Violet Design System -->
+    <color name="bg_deep">#141414</color>
+    <color name="bg_canvas_alt">#1A1A1A</color>
+    <color name="surface_card">#202020</color>
+    <color name="surface_elevated">#262626</color>
+    <color name="surface_raised">#2D2D2D</color>
+    <color name="stroke_subtle">#2F2F33</color>
+    <color name="stroke_violet">#3E2866</color>
+
+    <color name="accent_blue">#8B5CF6</color>
+    <color name="accent_soft">#A78BFA</color>
+    <color name="accent_iridescent">#BC82F2</color>
+    <color name="accent_violet_deep">#491999</color>
+    <color name="accent_blue_dim">#27184A</color>
+
+    <color name="text_primary">#F4F4F5</color>
+    <color name="text_body">#D4D4D8</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="text_muted">#6B7280</color>
+
+    <color name="status_ok">#34D399</color>
+    <color name="status_signal">#4ADE80</color>
+    <color name="status_warn">#FBBF24</color>
+    <color name="status_err">#F87171</color>
+    <color name="pin_dot_empty">#3A3A40</color>
+</resources>
