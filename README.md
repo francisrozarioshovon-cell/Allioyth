@@ -11,7 +11,7 @@
 [![Zero Root](https://img.shields.io/badge/Root%20%2F%20Shizuku-Not%20Required-10b981?style=for-the-badge)](#why-zero-root--banking-app-safe)
 [![Educational Use](https://img.shields.io/badge/Purpose-Educational%20%26%20Personal%20Only-f59e0b?style=for-the-badge)](#%EF%B8%8F-disclaimer--educational-purpose-only)
 
-[Download Latest APK](https://github.com/francisrozarioshovon-cell/Allioyth/releases/latest) · [Bangla PDF Manual](https://github.com/francisrozarioshovon-cell/Allioyth/releases/latest) · [UI Showcase](#-ui-showcase) · [Setup Guide](#-step-by-step-setup-guide) · [Bot Commands](#-telegram-bot-command-reference) · [Build From Source](#%EF%B8%8F-building-from-source)
+[Download Latest APK](https://github.com/francisrozarioshovon-cell/Allioyth/releases/latest) · [UI Showcase](#-ui-showcase) · [Architecture](#%EF%B8%8F-system-architecture) · [Setup Guide](#-step-by-step-setup-guide) · [Bot Commands](#-telegram-bot-command-reference) · [Build From Source](#%EF%B8%8F-building-from-source)
 
 </div>
 
@@ -141,8 +141,6 @@ Send any command directly to your own private bot chat (or tap `/menu` for butto
 ---
 
 ## 📋 Step-by-Step Setup Guide
-
-> **Prefer a visual Bangla walkthrough?** Download **`Allioyth_v1.3_Bangla_Manual.pdf`** (8-page illustrated guide with diagrams) from the [Latest GitHub Release](https://github.com/francisrozarioshovon-cell/Allioyth/releases/latest).
 
 ### Step 1: Create Your Private Telegram Bot & Find Your Chat ID
 
